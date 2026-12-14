@@ -195,7 +195,7 @@ def main(stdscr, name=0):
 
     projects_dict = load_project(file_name)
     new_project_dict = edit_projects(projects_dict, stdscr)
-    save(stdscr , name, new_project_dict)
+    save(stdscr , new_project_dict.get("Project Name"), new_project_dict)
 
 if __name__ == "__main__":
     wrapper(main)
